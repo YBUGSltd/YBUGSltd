@@ -1,6 +1,6 @@
-# YBUGS — Senior Software Engineering, AI Agents & Cybersecurity (London & Lahore)
+# YBUGS — Innovative Solutions for a Bug-Free World
 
-**YBUGS (YBUGS LTD)** is a 24-person software engineering, AI, and security house operating across **London (128 City Road, EC1V 2NX)** and **Lahore (DHA Phase 9)**. We help B2B SaaS startups, e-commerce brands, and digital agencies ship faster, secure production APIs, and scale senior engineering capacity under strict NDA.
+**YBUGS (YBUGS LTD)** is a 24-person software development, AI, and cybersecurity company operating across **London (128 City Road, EC1V 2NX)** and **Lahore (DHA Phase 9)**. We help B2B SaaS startups, e-commerce brands, and digital agencies build, secure, and scale digital products with dedicated engineering teams under strict NDA.
 
 - **Website:** [ybugs.com](https://ybugs.com)
 - **Case Studies:** [ybugs.com/case-studies](https://ybugs.com/case-studies/)
@@ -9,8 +9,8 @@
 
 ---
 
-### Core Engineering Practices
-1. **[Dedicated Developers & Resource Outsourcing](https://ybugs.com/services/hire-dedicated-developers/):** Senior React, Next.js, Node.js, Python, Flutter, AI/ML, QA Automation & DevOps engineers embedded directly in your Slack/Jira under strict NDA.
+### Core Company Capabilities
+1. **[Dedicated Developers & Resource Outsourcing](https://ybugs.com/services/hire-dedicated-developers/):** Full-Stack (React, Next.js, Node.js, Python, Laravel), Mobile (Flutter, React Native), AI/ML, QA Automation & DevOps engineers embedded directly in your Slack/Jira under strict NDA.
 2. **[AI Development & RAG Agents](https://ybugs.com/services/ai-development/):** Production PostgreSQL + pgvector RAG chatbots & WhatsApp Cloud API agents with live Shopify/CRM tool-calling.
 3. **[Custom Software, SaaS & Mobile Apps](https://ybugs.com/services/custom-software-development/):** Multi-tenant B2B SaaS MVPs, ERP/CRM platforms, and cross-platform/native mobile apps.
 4. **[E-Commerce Speed & CRO](https://ybugs.com/services/ecommerce-development/):** Shopify, Shopify Plus & WooCommerce native theme engineering and Core Web Vitals optimization.
