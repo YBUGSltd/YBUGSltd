@@ -1,7 +1,11 @@
 # YBUGS — Innovative Solutions for a Bug-Free World
 
 
+
+
 **YBUGS (YBUGS LTD)** is a 24-person software development, AI, and cybersecurity company operating across **London (128 City Road, EC1V 2NX)** and **Lahore (DHA Phase 9)**. We help B2B SaaS startups, e-commerce brands, and digital agencies build, secure, and scale digital products with dedicated engineering teams under strict NDA.
+
+
 
 
 - **Website:** [ybugs.com](https://ybugs.com)
@@ -10,7 +14,11 @@
 - **Book a 30-Min Scoping Call:** [Schedule on Google Calendar](https://calendar.google.com/calendar/appointments/schedules/AcZssZ0fSouu2ty9G42Rwad4s1AWJ-sHi15JOM2_9B5f1RXBJE374ytIDjZH1FxW2OhQT9FAxZvHG0yu)
 
 
+
+
 ---
+
+
 
 
 ### Core Company Capabilities
@@ -21,7 +29,11 @@
 5. **[Manual Penetration Testing](https://ybugs.com/services/penetration-testing/):** 5-day manual OWASP Web & API gray-box testing with curl reproductions, fix verification, and a signed Letter of Attestation.
 
 
+
+
 ---
+
+
 
 
 ### Verified Production Case Studies
@@ -33,7 +45,11 @@
 | **Multi-Tenant B2B Logistics SaaS MVP** (London) | **Shipped in 10 weeks** (Web + Flutter app) | [Read Case Study](https://ybugs.com/case-studies/b2b-logistics-saas-mvp-london/) |
 
 
+
+
 ---
+
+
 
 
 ### Connect With YBUGS
@@ -42,10 +58,16 @@
 - **Rated 5.0 ★ on GoodFirms · Verified on Clutch & The Manifest**
 
 
+
+
 ### Live Client Portfolio
+
+> **Full End-to-End Delivery by YBUGS:** Every project below was designed from scratch in **Figma**, engineered from scratch in-house, hardened with **manual OWASP penetration testing**, and deployed to live production by our team.
 - **[Vive](https://vive.download/)** — Smart QR vehicle alert platform (private WhatsApp, SMS & call alerts, GDPR-compliant, zero app required).
 - **[TeckyWizard](https://teckywizard.com/)** — US private & government-sector software engineering, application security, penetration testing & compliance platform.
 - **[Tainzy Naturals](https://www.tainzynaturals.com/)** — Direct-to-consumer health & wellness Shopify storefront (DRAP & Halal certified supplements, live order tracking & WhatsApp support).
 - **[Perfix](https://perfix.co.il/)** — Bilingual Hebrew/Arabic RTL local services marketplace connecting 297+ vetted tradespeople across 58 towns.
 - **[MyPropertyStatus](https://mypropertystatus.com/)** — Custom PropTech web portal for real-time property status & client milestone tracking.
+
+
 
