@@ -32,3 +32,10 @@
 - **Inquiries:** contact@ybugs.com | **WhatsApp / Tel:** +92 317 4240211
 - **LinkedIn:** [linkedin.com/company/ybugs](https://www.linkedin.com/company/ybugs)
 - **Rated 5.0 ★ on GoodFirms · Verified on Clutch & The Manifest**
+
+### Live Client Portfolio
+- **[Vive](https://vive.download/)** — Smart QR vehicle alert platform (private WhatsApp, SMS & call alerts, GDPR-compliant, zero app required).
+- **[TeckyWizard](https://teckywizard.com/)** — US private & government-sector software engineering, application security, penetration testing & compliance platform.
+- **[Tainzy Naturals](https://www.tainzynaturals.com/)** — Direct-to-consumer health & wellness Shopify storefront (DRAP & Halal certified supplements, live order tracking & WhatsApp support).
+- **[Perfix](https://perfix.co.il/)** — Bilingual Hebrew/Arabic RTL local services marketplace connecting 297+ vetted tradespeople across 58 towns.
+- **MyPropertyStatus** — Custom PropTech web portal for real-time property status & client milestone tracking.
