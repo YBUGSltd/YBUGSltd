@@ -1,16 +1,34 @@
-## Hi there 👋
+# YBUGS — Senior Software Engineering, AI Agents & Cybersecurity (London & Lahore)
 
-<!--
-**YBUGSltd/YBUGSltd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**YBUGS (YBUGS LTD)** is a 24-person software engineering, AI, and security house operating across **London (128 City Road, EC1V 2NX)** and **Lahore (DHA Phase 9)**. We help B2B SaaS startups, e-commerce brands, and digital agencies ship faster, secure production APIs, and scale senior engineering capacity under strict NDA.
 
-Here are some ideas to get you started:
+- **Website:** [ybugs.com](https://ybugs.com)
+- **Case Studies:** [ybugs.com/case-studies](https://ybugs.com/case-studies/)
+- **Free 2-Day Website & Security Audit:** [ybugs.com/free-website-audit](https://ybugs.com/free-website-audit/)
+- **Book a 30-Min Scoping Call:** [Schedule on Google Calendar](https://calendar.google.com/calendar/appointments/schedules/AcZssZ0fSouu2ty9G42Rwad4s1AWJ-sHi15JOM2_9B5f1RXBJE374ytIDjZH1FxW2OhQT9FAxZvHG0yu)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Core Engineering Practices
+1. **[Dedicated Developers & Resource Outsourcing](https://ybugs.com/services/hire-dedicated-developers/):** Senior React, Next.js, Node.js, Python, Flutter, AI/ML, QA Automation & DevOps engineers embedded directly in your Slack/Jira under strict NDA.
+2. **[AI Development & RAG Agents](https://ybugs.com/services/ai-development/):** Production PostgreSQL + pgvector RAG chatbots & WhatsApp Cloud API agents with live Shopify/CRM tool-calling.
+3. **[Custom Software, SaaS & Mobile Apps](https://ybugs.com/services/custom-software-development/):** Multi-tenant B2B SaaS MVPs, ERP/CRM platforms, and cross-platform/native mobile apps.
+4. **[E-Commerce Speed & CRO](https://ybugs.com/services/ecommerce-development/):** Shopify, Shopify Plus & WooCommerce native theme engineering and Core Web Vitals optimization.
+5. **[Manual Penetration Testing](https://ybugs.com/services/penetration-testing/):** 5-day manual OWASP Web & API gray-box testing with curl reproductions, fix verification, and a signed Letter of Attestation.
+
+---
+
+### Verified Production Case Studies
+| Project | Outcome | Breakdown |
+|---|---|---|
+| **RAG WhatsApp & Shopify AI Agent** (UK E-Com) | **48% auto-resolved** · <12s reply | [Read Case Study](https://ybugs.com/case-studies/ai-whatsapp-support-agent-uk-ecommerce/) |
+| **Shopify Speed & Mobile CRO Overhaul** (UK/Gulf) | **+34% mobile conversions** · LCP 5.8s → 1.6s | [Read Case Study](https://ybugs.com/case-studies/ecommerce-speed-cro-shopify-overhaul/) |
+| **5-Day Manual FinTech API Pen-Test** (UK SaaS) | **11 high-risk flaws** · £120k+ deal unlocked | [Read Case Study](https://ybugs.com/case-studies/saas-penetration-testing-security-audit-uk-fintech/) |
+| **Multi-Tenant B2B Logistics SaaS MVP** (London) | **Shipped in 10 weeks** (Web + Flutter app) | [Read Case Study](https://ybugs.com/case-studies/b2b-logistics-saas-mvp-london/) |
+
+---
+
+### Connect With YBUGS
+- **Inquiries:** contact@ybugs.com | **WhatsApp / Tel:** +92 317 4240211
+- **LinkedIn:** [linkedin.com/company/ybugs](https://www.linkedin.com/company/ybugs)
+- **Rated 5.0 ★ on GoodFirms · Verified on Clutch & The Manifest**
